@@ -86,10 +86,10 @@
     },
     {
         "iconUrl": "https://www.google.com/s2/favicons?domain=https://diziwatch.app&sz=%size%",
-        "fileHash": "sha256-eaa728b4e4e7345537defa416ee7ce3652c09948a988af9d0dab921bc5b093c6",
+        "fileHash": "sha256-14b3f12050751b92391a0c3327d2c46fd6d1a1f6e2328461fac3e20755ae9a32",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/faruktunc/frukon",
-        "fileSize": 46157,
+        "fileSize": 65584,
         "status": 3,
         "language": "tr",
         "authors": [
@@ -98,7 +98,7 @@
         "tvTypes": [
             "TvSeries"
         ],
-        "version": 5,
+        "version": 6,
         "internalName": "DiziWatch",
         "description": "Yabancı dizi ve anime izleme sitesi.",
         "url": "https://raw.githubusercontent.com/faruktunc/frukon/builds/DiziWatch.cs3",
