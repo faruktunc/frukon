@@ -16,7 +16,7 @@
         ],
         "version": 3,
         "internalName": "DiziFilmIzle",
-        "description": "Yabanc\u0131 film ve dizi izleme sitesi.",
+        "description": "Yabancı film ve dizi izleme sitesi.",
         "url": "https://raw.githubusercontent.com/faruktunc/frukon/builds/DiziFilmIzle.cs3",
         "name": "DiziFilmIzle"
     },
@@ -37,16 +37,16 @@
         ],
         "version": 3,
         "internalName": "DiziLife",
-        "description": "Yabanc\u0131 dizi ve film izleme sitesi (dizi80.life).",
+        "description": "Yabancı dizi ve film izleme sitesi (dizi80.life).",
         "url": "https://raw.githubusercontent.com/faruktunc/frukon/builds/DiziLife.cs3",
         "name": "DiziLife"
     },
     {
         "iconUrl": "https://www.google.com/s2/favicons?domain=https://dizipal1591.com&sz=%size%",
-        "fileHash": "sha256-acdd3fe00f040edc7654c38f5e065a6277bf19e3e60d958b9a99e15b79ba76fa",
+        "fileHash": "sha256-76acee1e274ef770d03d44ac23a92601c8d0235ce4e2f7af21204fba634bc206",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/faruktunc/frukon",
-        "fileSize": 47392,
+        "fileSize": 61177,
         "status": 3,
         "language": "tr",
         "authors": [
@@ -56,18 +56,18 @@
             "TvSeries",
             "Movie"
         ],
-        "version": 5,
+        "version": 6,
         "internalName": "DiziPal",
-        "description": "Yabanc\u0131 dizi ve film izleme sitesi.",
+        "description": "Yabancı dizi ve film izleme sitesi.",
         "url": "https://raw.githubusercontent.com/faruktunc/frukon/builds/DiziPal.cs3",
         "name": "DiziPal"
     },
     {
         "iconUrl": "https://www.google.com/s2/favicons?domain=https://dizipal.bid&sz=%size%",
-        "fileHash": "sha256-c7c618d57f29705a66dac9bd03c3445f5c5147242368f1568400cbdbff1c3d98",
+        "fileHash": "sha256-22168c2fd88d63482edffa2bf636f3ec21a93e3a12ee21578893ca3dfe9d445b",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/faruktunc/frukon",
-        "fileSize": 50695,
+        "fileSize": 63125,
         "status": 3,
         "language": "tr",
         "authors": [
@@ -78,9 +78,9 @@
             "TvSeries",
             "Anime"
         ],
-        "version": 3,
+        "version": 4,
         "internalName": "DizipalExtended",
-        "description": "Yabanc\u0131 dizi, film ve anime izleme sitesi (dizipal.bid aynas\u0131).",
+        "description": "Yabancı dizi, film ve anime izleme sitesi (dizipal.bid aynası).",
         "url": "https://raw.githubusercontent.com/faruktunc/frukon/builds/DizipalExtended.cs3",
         "name": "DizipalExtended"
     },
@@ -100,16 +100,16 @@
         ],
         "version": 5,
         "internalName": "DiziWatch",
-        "description": "Yabanc\u0131 dizi ve anime izleme sitesi.",
+        "description": "Yabancı dizi ve anime izleme sitesi.",
         "url": "https://raw.githubusercontent.com/faruktunc/frukon/builds/DiziWatch.cs3",
         "name": "DiziWatch"
     },
     {
         "iconUrl": "https://www.google.com/s2/favicons?domain=https://filmmakinesi.to&sz=%size%",
-        "fileHash": "sha256-7d888104be3e916f70385705ada8fd176e6a860b31069b9dc2c8f0d4b3682e54",
+        "fileHash": "sha256-229a27b67728ff7178763e05a475c8ca113f30aff2983175f55b2d02a23be81d",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/faruktunc/frukon",
-        "fileSize": 51110,
+        "fileSize": 66140,
         "status": 3,
         "language": "tr",
         "authors": [
@@ -119,7 +119,7 @@
             "Movie",
             "TvSeries"
         ],
-        "version": 5,
+        "version": 6,
         "internalName": "FilmMakinesi",
         "description": "Film ve dizi izleme sitesi.",
         "url": "https://raw.githubusercontent.com/faruktunc/frukon/builds/FilmMakinesi.cs3",
@@ -127,10 +127,10 @@
     },
     {
         "iconUrl": "https://www.google.com/s2/favicons?domain=https://www.hdfilmcehennemi.nl&sz=%size%",
-        "fileHash": "sha256-cb6a19dae4445e2fd248423fb5f1d7344d93618193ce99b46a2b75f2b09f3f0f",
+        "fileHash": "sha256-357c693727bfab305842ad77b91acc2f2bae4780d41db7f166f3d250f6e01a2a",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/faruktunc/frukon",
-        "fileSize": 65949,
+        "fileSize": 80565,
         "status": 3,
         "language": "tr",
         "authors": [
@@ -140,7 +140,7 @@
             "Movie",
             "TvSeries"
         ],
-        "version": 5,
+        "version": 6,
         "internalName": "HDFilmCehennemi",
         "description": "HD film izleme sitesi.",
         "url": "https://raw.githubusercontent.com/faruktunc/frukon/builds/HDFilmCehennemi.cs3",
