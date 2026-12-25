@@ -1,10 +1,10 @@
 [
     {
         "iconUrl": "https://www.google.com/s2/favicons?domain=https://dizifilmizle.to&sz=%size%",
-        "fileHash": "sha256-763aeeb77fb4050d482142ac253df8002cf219bf285bb9e4c2cc7e73f5cce452",
+        "fileHash": "sha256-531a1e1cf4e468553a587afe029a0e1f2d4ac797d532d3cf3489ac321bc24bfc",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/faruktunc/frukon",
-        "fileSize": 56939,
+        "fileSize": 68642,
         "status": 3,
         "language": "tr",
         "authors": [
@@ -14,7 +14,7 @@
             "Movie",
             "TvSeries"
         ],
-        "version": 3,
+        "version": 4,
         "internalName": "DiziFilmIzle",
         "description": "Yabancı film ve dizi izleme sitesi.",
         "url": "https://raw.githubusercontent.com/faruktunc/frukon/builds/DiziFilmIzle.cs3",
