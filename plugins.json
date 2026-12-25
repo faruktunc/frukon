@@ -106,10 +106,10 @@
     },
     {
         "iconUrl": "https://www.google.com/s2/favicons?domain=https://filmmakinesi.to&sz=%size%",
-        "fileHash": "sha256-229a27b67728ff7178763e05a475c8ca113f30aff2983175f55b2d02a23be81d",
+        "fileHash": "sha256-873401c098ed57d667b8791b5fe6523785b091fcdde2961f2974cf38d95d3333",
         "apiVersion": 1,
         "repositoryUrl": "https://github.com/faruktunc/frukon",
-        "fileSize": 66140,
+        "fileSize": 67863,
         "status": 3,
         "language": "tr",
         "authors": [
@@ -119,7 +119,7 @@
             "Movie",
             "TvSeries"
         ],
-        "version": 6,
+        "version": 7,
         "internalName": "FilmMakinesi",
         "description": "Film ve dizi izleme sitesi.",
         "url": "https://raw.githubusercontent.com/faruktunc/frukon/builds/FilmMakinesi.cs3",
